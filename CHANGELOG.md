@@ -1,5 +1,9 @@
 # Changelog
 
+## Retired (2026-11-29)
+
+- Lilo.blog is retired and no longer maintained. Its successor is [Lilo Page](https://www.lilo.page). See the README for what this means for existing blogs.
+
 ## Version 3.1.0 (2023-02-20)
 
 - Update to Hugo v0.110.0.
