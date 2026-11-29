@@ -18,7 +18,7 @@ Please do not create new blogs from this template.
 - **Your blog keeps running.** It lives in your own GitHub repository and on your own Netlify site. Retiring this template switches nothing off.
 - **Your posts are yours.** They are Markdown files and images in the `content` folder of your repository.
 - **There will be no more updates.** Netlify has [deprecated Git Gateway](https://docs.netlify.com/manage/security/secure-access-to-sites/git-gateway/), the service that connects the editor to your repository. It continues to work for blogs that already use it. New installations are no longer supported.
-- **The website www.lilo.blog is gone**, and we are giving up the domain lilo.blog in December 2026. After that we have no say over where links to it lead. If the footer of your blog still links to Lilo.blog, change the link to `https://www.lilo.page`: in the editor, open "Einstellungen", then "Allgemein", and edit "Fusszeile links" and "Fusszeile rechts".
+- **The website `www.lilo.blog` is gone**, and we are giving up the domain lilo.blog in December 2026. After that we have no say over where links to it lead. If the footer of your blog still links to Lilo.blog, change the link to `https://www.lilo.page`: in the editor, open "Einstellungen", then "Allgemein", and edit "Fusszeile links" and "Fusszeile rechts".
 
 Questions? Write to info@lilo.page.
 
@@ -37,7 +37,7 @@ Bitte erstelle keine neuen Blogs mehr mit dieser Vorlage.
 - **Dein Blog läuft weiter.** Er liegt in deinem eigenen GitHub-Repository und auf deiner eigenen Netlify-Website. Mit dem Ende dieser Vorlage wird nichts abgeschaltet.
 - **Deine Beiträge gehören dir.** Es sind Markdown-Dateien und Bilder im Ordner `content` deines Repositorys.
 - **Es gibt keine Updates mehr.** Netlify hat [Git Gateway abgekündigt](https://docs.netlify.com/manage/security/secure-access-to-sites/git-gateway/), den Dienst, der den Editor mit deinem Repository verbindet. Für bestehende Blogs funktioniert er weiter. Neue Installationen werden nicht mehr unterstützt.
-- **Die Website www.lilo.blog gibt es nicht mehr**, und die Domain lilo.blog geben wir im Dezember 2026 auf. Danach haben wir keinen Einfluss mehr darauf, wohin Links dorthin führen. Verweist die Fusszeile deines Blogs noch auf Lilo.blog? Dann ändere den Link auf `https://www.lilo.page`: Öffne im Editor "Einstellungen", dann "Allgemein", und bearbeite "Fusszeile links" und "Fusszeile rechts".
+- **Die Website `www.lilo.blog` gibt es nicht mehr**, und die Domain lilo.blog geben wir im Dezember 2026 auf. Danach haben wir keinen Einfluss mehr darauf, wohin Links dorthin führen. Verweist die Fusszeile deines Blogs noch auf Lilo.blog? Dann ändere den Link auf `https://www.lilo.page`: Öffne im Editor "Einstellungen", dann "Allgemein", und bearbeite "Fusszeile links" und "Fusszeile rechts".
 
 Fragen? Schreib an info@lilo.page.
 
